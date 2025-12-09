@@ -1,0 +1,5 @@
+{
+  "name": "Helix AI Orchestrator",
+  "description": "A strategic AI-agent orchestrator that routes tasks to specialized simulated engines like Notebook LLM and ChatGPT.",
+  "requestFramePermissions": []
+}
